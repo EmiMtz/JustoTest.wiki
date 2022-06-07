@@ -9,7 +9,6 @@ these are examples of the app running
 
 | Profile Example | Profile Example 2 | Profile Example 3 | Profile Example 4 |
 --------- | --------- | ---------| ---------|
-<img width="520" alt="Captura de Pantalla 2022-06-07 a la(s) 2 40 10" src="https://user-images.githubusercontent.com/47263592/172329592-30b04d72-bdd6-49dc-93bb-2f653ff89606.png"> | <img width="520" alt="Captura de Pantalla 2022-06-07 a la(s) 2 57 58" src="https://user-images.githubusercontent.com/47263592/172329606-12ce8366-ece9-4e61-b010-75f24f7988b4.png"> | <img width="520" alt="Captura de Pantalla 2022-06-07 a la(s) 3 16 45" src="https://user-images.githubusercontent.com/47263592/172331974-b23d2125-ec50-42b6-85cd-420914860dfb.png"> | 
-<img width="520" alt="Captura de Pantalla 2022-06-07 a la(s) 3 17 58" src="https://user-images.githubusercontent.com/47263592/172332044-c68f38c9-251f-4bee-861f-88974eb3116b.png"> |
+<img width="520" alt="Captura de Pantalla 2022-06-07 a la(s) 2 40 10" src="https://user-images.githubusercontent.com/47263592/172329592-30b04d72-bdd6-49dc-93bb-2f653ff89606.png"> | <img width="520" alt="Captura de Pantalla 2022-06-07 a la(s) 2 57 58" src="https://user-images.githubusercontent.com/47263592/172329606-12ce8366-ece9-4e61-b010-75f24f7988b4.png"> | <img width="520" alt="Captura de Pantalla 2022-06-07 a la(s) 3 16 45" src="https://user-images.githubusercontent.com/47263592/172331974-b23d2125-ec50-42b6-85cd-420914860dfb.png"> | <img width="520" alt="Captura de Pantalla 2022-06-07 a la(s) 3 17 58" src="https://user-images.githubusercontent.com/47263592/172332044-c68f38c9-251f-4bee-861f-88974eb3116b.png"> |
 
 
